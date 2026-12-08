@@ -62,7 +62,7 @@ static int visible(int b) {
     if (mode == MODE_PLAY) return b != B_SKIP;
     return 0;
 }
-#define DPAD_SIZE 200.0f
+#define DPAD_SIZE 150.0f
 #define DPAD_X 34.0f
 #define DPAD_Y (-30.0f)
 static const int DIR_BTN[4] = {SDL_GAMEPAD_BUTTON_DPAD_UP, SDL_GAMEPAD_BUTTON_DPAD_RIGHT, SDL_GAMEPAD_BUTTON_DPAD_DOWN,
